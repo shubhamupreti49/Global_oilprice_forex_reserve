@@ -41,6 +41,7 @@ The research employs a **VAR(4)** model on the second differences of the inflati
 * **No Serial Correlation:** Portmanteau Test p-value: 0.4.
 * **No Heteroskedasticity (ARCH Effect):** ARCH Test p-value: 0.9934.
 * **Stability:** Confirmed by OLS-CUSUM test (coefficients are stable over time).
+* **Normality:** The residual normality tests fail, which may reflect the small annual sample. Read the p-values with that in mind.
 
 ---
 
@@ -52,13 +53,16 @@ The findings underscore the need for macro-level policy adjustments to insulate 
 2.  **Energy Diversification:** Reduce structural oil import dependence by investing in **hydropower and renewable energy**.
 3.  **Flexible Fuel Pricing:** Adopt a **partial pass-through mechanism** to balance the effects on consumer inflation and reserve conservation, which is currently strained by price stabilization policies.
 
-### 📂 Repository Structure 
+### 📂 Files
 
-This repository will soon contain:
+| File | Contents |
+| :-- | :-- |
+| [`Shubham_Upreti_Final_Paper.pdf`](Shubham_Upreti_Final_Paper.pdf) | Final paper |
+| [`R_studio_test.Rmd`](R_studio_test.Rmd) | R code for the VAR model, diagnostics, Granger tests and impulse responses |
+| [`Final data for research.xlsx`](Final%20data%20for%20research.xlsx) | Annual data, 1979–2021 |
+| [`Graphs generated from the research.pdf`](Graphs%20generated%20from%20the%20research.pdf) | Figures |
 
-* **`data/`**: Raw and processed time-series data.
-* **`code/`**: R scripts used for VAR estimation, diagnostics, and IRF/Granger Causality analysis.
-* **`paper/`**: The final research paper (`Shubham_Upreti_Final_Paper.pdf`).
+Also available as an [SSRN working paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5571058).
 
 ### ✍️ Author
 

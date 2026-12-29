@@ -1,5 +1,5 @@
 ---
-title: "NEW_test_for_Shubham"
+title: "Oil Price Shocks and Nepal's Foreign Exchange Reserves"
 output: html_document
 date: "2025-07-15"
 ---
@@ -25,10 +25,7 @@ reload data in here
 
 ```{r}
 library(readxl)
-Final_Data_for_Research <- read_excel("/Users/shubhamupreti/Documents/Lumiere Research/Final_Data_for_Research.xlsx")
-
-colnames(Final_Data_for_Research) <- Final_Data_for_Research[1,]
-Final_Data_for_Research <- Final_Data_for_Research[-1,]
+Final_Data_for_Research <- read_excel("Final data for research.xlsx")
 
 ```
 
@@ -55,6 +52,14 @@ Final_Data_for_Research$reserex_inf <- adjust_for_inflation(Final_Data_for_Resea
 ```
 
 
+do a transformation of the data (take first differences recheck first part)
+```{r}
+diff_op <- diff(Final_Data_for_Research$op_inf)
+diff_reserve <- diff(Final_Data_for_Research$reserex_inf)
+dd_op <- diff(diff_op)
+dd_reserve <- diff(diff_reserve)
+```
+
 determine persistence (acf,pacf)
 
 Bullet Points
@@ -69,14 +74,6 @@ pacf(dd_reserve)
 pacf(dd_op)
 ```
 
-
-do a transformation of the data (take first differences recheck first part)
-```{r}
-diff_op <- diff(Final_Data_for_Research$op_inf)
-diff_reserve <- diff(Final_Data_for_Research$reserex_inf)
-dd_op <- diff(diff_op)
-dd_reserve <- diff(diff_reserve)
-```
 
 #Replace diff_op with dd_op and diff_reserve with dd_reserve
 
